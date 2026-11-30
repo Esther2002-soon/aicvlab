@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T01:29:28Z",
+ "updated": "2026-11-30T08:38:22Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 365,
  "years": [
@@ -822,7 +822,7 @@
      "title": "SHEL5K: An extended dataset and benchmarking for safety helmet detection",
      "authors": "ME Otgonbold, M Gochoo, F Alnajjar, L Ali, TH Tan, JW Hsieh, PY Chen",
      "venue": "Sensors 22 (6), 2315, 2022",
-     "cited_by": 84,
+     "cited_by": 86,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:yB1At4FlUx8C",
      "citation_id": "mXUOEzwAAAAJ:yB1At4FlUx8C"
     },
@@ -867,7 +867,7 @@
      "title": "Parallel residual bi-fusion feature pyramid network for accurate single-shot object detection",
      "authors": "PY Chen, MC Chang, JW Hsieh, YS Chen",
      "venue": "IEEE Transactions on Image Processing 30, 9099 - 9111, 2021",
-     "cited_by": 170,
+     "cited_by": 171,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:JQOojiI6XY0C",
      "citation_id": "mXUOEzwAAAAJ:JQOojiI6XY0C"
     },
@@ -1000,7 +1000,7 @@
      "title": "CSPNet: AnewbackbonethatcanenhancelearningcapabilityofCNN",
      "authors": "LHY WangcY, YH Wu",
      "venue": "IEEE/CVFConferenceonComputerVisionandPatternRecognitionWorkshops. Piscataway …, 2020",
-     "cited_by": 74,
+     "cited_by": 71,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:cWzG1nlazyYC",
      "citation_id": "mXUOEzwAAAAJ:cWzG1nlazyYC"
     },
@@ -1072,7 +1072,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7382,
+     "cited_by": 7393,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1582,7 +1582,7 @@
      "title": "Symmetrical SURF and its applications to vehicle detection and vehicle make and model recognition",
      "authors": "JW Hsieh, LC Chen, DY Chen",
      "venue": "IEEE Transactions on intelligent transportation systems 15 (1), 6-20, 2014",
-     "cited_by": 265,
+     "cited_by": 266,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:e5wmG9Sq2KIC",
      "citation_id": "mXUOEzwAAAAJ:e5wmG9Sq2KIC"
     },
@@ -1802,7 +1802,7 @@
      "title": "Vision-based vehicle surveillance and parking lot management using multiple cameras",
      "authors": "LC Chen, JW Hsieh, WR Lai, CX Wu, SY Chen",
      "venue": "2010 Sixth International Conference on Intelligent Information Hiding and …, 2010",
-     "cited_by": 34,
+     "cited_by": 35,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:vV6vV6tmYwMC",
      "citation_id": "mXUOEzwAAAAJ:vV6vV6tmYwMC"
     },
@@ -2097,7 +2097,7 @@
      "title": "Vehicle detection using normalized color and edge map",
      "authors": "LW Tsai, JW Hsieh, KC Fan",
      "venue": "IEEE transactions on Image Processing 16 (3), 850-864, 2007",
-     "cited_by": 356,
+     "cited_by": 357,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:tOudhMTPpwUC",
      "citation_id": "mXUOEzwAAAAJ:tOudhMTPpwUC"
     },
@@ -2304,7 +2304,7 @@
      "title": "Fast stitching algorithm for moving object detection and mosaic construction",
      "authors": "JW Hsieh",
      "venue": "Image and Vision Computing 22 (4), 291-306, 2004",
-     "cited_by": 103,
+     "cited_by": 102,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:roLk4NBRz8UC",
      "citation_id": "mXUOEzwAAAAJ:roLk4NBRz8UC"
     },
@@ -2809,7 +2809,7 @@
      "title": "MixNet: toward accurate detection of challenging scene text in the wild. 2023",
      "authors": "YX Zeng, JW Hsieh, X Li, MC Chang",
      "venue": "URL https://arxiv. org/abs/2308.12817, 0",
-     "cited_by": 2,
+     "cited_by": 1,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:PyEswDtIyv0C",
      "citation_id": "mXUOEzwAAAAJ:PyEswDtIyv0C"
     },
