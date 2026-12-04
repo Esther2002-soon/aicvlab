@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:43:14Z",
+ "updated": "2026-12-04T08:00:29Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 365,
  "years": [
@@ -74,7 +74,7 @@
      "title": "MICROVITV2: BEYOND THE FLOPS FOR EDGE ENERGY-FRIENDLY VISION TRANSFORMERS",
      "authors": "N Setyawan, CC Sun, MH Hsu, WK Kuo, JW Hsieh",
      "venue": "IEEE International Conference on Image Processing 2026, 2026",
-     "cited_by": 3,
+     "cited_by": 4,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:yxmsSjX2EkcC",
      "citation_id": "mXUOEzwAAAAJ:yxmsSjX2EkcC"
     },
@@ -87,10 +87,10 @@
      "citation_id": "mXUOEzwAAAAJ:rHJHxKgnXwkC"
     },
     {
-     "title": "Confidence Scores in Open-Vocabulary Detection are a Biased Mixture of Scale and Semantics",
+     "title": "Confidence scores in open-vocabulary detection are a biased mixture of scale and semantics",
      "authors": "YT Soon, JW Hsieh",
      "venue": "International Conference on Pattern Recognition, 189-202, 2026",
-     "cited_by": 0,
+     "cited_by": 1,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:LPtt_HFRSbwC",
      "citation_id": "mXUOEzwAAAAJ:LPtt_HFRSbwC"
     },
@@ -431,7 +431,7 @@
      "title": "The 9th AI City Challenge",
      "authors": "Z Tang, S Wang, DC Anastasiu, MC Chang, A Sharma, Q Kong, N Kobori, ...",
      "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision …, 2025",
-     "cited_by": 107,
+     "cited_by": 108,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:7H_MAutzIkAC",
      "citation_id": "mXUOEzwAAAAJ:7H_MAutzIkAC"
     }
@@ -681,7 +681,7 @@
      "title": "Fisheye8k: A benchmark and dataset for fisheye camera object detection",
      "authors": "M Gochoo, ME Otgonbold, E Ganbold, JW Hsieh, MC Chang, PY Chen, ...",
      "venue": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2023",
-     "cited_by": 95,
+     "cited_by": 96,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:VaXvl8Fpj5cC",
      "citation_id": "mXUOEzwAAAAJ:VaXvl8Fpj5cC"
     },
@@ -822,7 +822,7 @@
      "title": "SHEL5K: An extended dataset and benchmarking for safety helmet detection",
      "authors": "ME Otgonbold, M Gochoo, F Alnajjar, L Ali, TH Tan, JW Hsieh, PY Chen",
      "venue": "Sensors 22 (6), 2315, 2022",
-     "cited_by": 86,
+     "cited_by": 87,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:yB1At4FlUx8C",
      "citation_id": "mXUOEzwAAAAJ:yB1At4FlUx8C"
     },
@@ -891,7 +891,7 @@
      "title": "Binary sensors-based privacy-preserved activity recognition of elderly living alone using an RNN",
      "authors": "TH Tan, L Badarch, WX Zeng, M Gochoo, FS Alnajjar, JW Hsieh",
      "venue": "Sensors 21 (16), 5371, 2021",
-     "cited_by": 30,
+     "cited_by": 32,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:ZuybSZzF8UAC",
      "citation_id": "mXUOEzwAAAAJ:ZuybSZzF8UAC"
     },
@@ -1000,7 +1000,7 @@
      "title": "CSPNet: AnewbackbonethatcanenhancelearningcapabilityofCNN",
      "authors": "LHY WangcY, YH Wu",
      "venue": "IEEE/CVFConferenceonComputerVisionandPatternRecognitionWorkshops. Piscataway …, 2020",
-     "cited_by": 74,
+     "cited_by": 71,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:cWzG1nlazyYC",
      "citation_id": "mXUOEzwAAAAJ:cWzG1nlazyYC"
     },
@@ -1016,7 +1016,7 @@
      "title": "Recursive hybrid fusion pyramid network for real-time small object detection on embedded devices",
      "authors": "PY Chen, JW Hsieh, CY Wang, HYM Liao",
      "venue": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2020",
-     "cited_by": 44,
+     "cited_by": 45,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:mVmsd5A6BfQC",
      "citation_id": "mXUOEzwAAAAJ:mVmsd5A6BfQC"
     },
@@ -1072,7 +1072,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7399,
+     "cited_by": 7404,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1093,7 +1093,7 @@
      "title": "Enriching variety of layer-wise learning information by gradient combination",
      "authors": "CY Wang, HYM Liao, PY Chen, JW Hsieh",
      "venue": "2019 IEEE/CVF International Conference on Computer Vision Workshop (ICCVW …, 2019",
-     "cited_by": 42,
+     "cited_by": 41,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:b0M2c_1WBrUC",
      "citation_id": "mXUOEzwAAAAJ:b0M2c_1WBrUC"
     },
@@ -2748,7 +2748,7 @@
      "title": "M, Yeh IH., Wu YH, Chen PY, Hsieh JW (2019) CSPNet: a new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HY Liao",
      "venue": "arXiv preprint arXiv:1911.11929, 1911",
-     "cited_by": 4,
+     "cited_by": 2,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:FAceZFleit8C",
      "citation_id": "mXUOEzwAAAAJ:FAceZFleit8C"
     },
