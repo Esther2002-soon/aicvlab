@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T08:00:29Z",
+ "updated": "2026-12-06T07:45:29Z",
  "author_id": "mXUOEzwAAAAJ",
- "count": 365,
+ "count": 367,
  "years": [
   {
    "year": "2026",
@@ -125,6 +125,22 @@
      "cited_by": 0,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:3NQIlFlcGxIC",
      "citation_id": "mXUOEzwAAAAJ:3NQIlFlcGxIC"
+    },
+    {
+     "title": "RVL-DiffGrid: Robust Vision-Language Diffusion for Counting with Hierarchical Semantic Grids",
+     "authors": "MN Achmadiah, MR Agam, CC Sun, MH Hsu, WK Kuo, JW Hsieh",
+     "venue": "2026 IEEE International Conference on Multimedia and Expo Workshops (ICMEW), 1-6, 2026",
+     "cited_by": 0,
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:mKu_rENv82IC",
+     "citation_id": "mXUOEzwAAAAJ:mKu_rENv82IC"
+    },
+    {
+     "title": "CATS-Diff: Channel-Adaptive Timestep Selection for Efficient Diffusion Model Training",
+     "authors": "MR Agam, MN Achmadiah, CC Sun, HK Su, JW Hsieh",
+     "venue": "2026 IEEE International Conference on Multimedia and Expo Workshops (ICMEW), 1-6, 2026",
+     "cited_by": 0,
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:sszUF3NjhM4C",
+     "citation_id": "mXUOEzwAAAAJ:sszUF3NjhM4C"
     },
     {
      "title": "Ubi-Media Computing, Pervasive Systems, Algorithms and Networks: 14th International Conference on Ubi-Media Computing, Ubi-Media 2026, Penang, Malaysia, January 18–22, 2026 …",
@@ -295,7 +311,7 @@
      "title": "FaceLiVT: Face Recognition Using Linear Vision Transformer with Structural Reparameterization for Mobile Device",
      "authors": "JWH Novendra Setyawan, Chi-Chia Sun, Mao-Hsiu Hsu, Wen-Kai Kuo",
      "venue": "2025 IEEE International Conference on Image Processing (ICIP), 2025",
-     "cited_by": 24,
+     "cited_by": 26,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:43bX7VzcjpAC",
      "citation_id": "mXUOEzwAAAAJ:43bX7VzcjpAC"
     },
@@ -303,7 +319,7 @@
      "title": "RepSFNet: A Single Fusion Network with Structural Reparameterization for Crowd Counting",
      "authors": "MN Achmadiah, CC Sun, WK Kuo, JW Hsieh",
      "venue": "2025 IEEE International Conference on Advanced Visual and Signal-Based …, 2025",
-     "cited_by": 4,
+     "cited_by": 6,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:lgwcVrK6X84C",
      "citation_id": "mXUOEzwAAAAJ:lgwcVrK6X84C"
     },
@@ -375,7 +391,7 @@
      "title": "Microvit: A vision transformer with low complexity self attention for edge device",
      "authors": "N Setyawan, CC Sun, MH Hsu, WK Kuo, JW Hsieh",
      "venue": "2025 IEEE International Symposium on Circuits and Systems (ISCAS), 1-5, 2025",
-     "cited_by": 31,
+     "cited_by": 33,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:lvd772isFD0C",
      "citation_id": "mXUOEzwAAAAJ:lvd772isFD0C"
     },
@@ -572,7 +588,7 @@
      "title": "Smiletrack: Similarity learning for occlusion-aware multiple object tracking",
      "authors": "YH Wang, JW Hsieh, PY Chen, MC Chang, HH So, X Li",
      "venue": "Proceedings of the AAAI conference on artificial intelligence 38 (6), 5740-5748, 2024",
-     "cited_by": 210,
+     "cited_by": 211,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:HbR8gkJAVGIC",
      "citation_id": "mXUOEzwAAAAJ:HbR8gkJAVGIC"
     },
@@ -681,7 +697,7 @@
      "title": "Fisheye8k: A benchmark and dataset for fisheye camera object detection",
      "authors": "M Gochoo, ME Otgonbold, E Ganbold, JW Hsieh, MC Chang, PY Chen, ...",
      "venue": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2023",
-     "cited_by": 96,
+     "cited_by": 95,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:VaXvl8Fpj5cC",
      "citation_id": "mXUOEzwAAAAJ:VaXvl8Fpj5cC"
     },
@@ -815,7 +831,7 @@
      "authors": "CW Chang, S Santra, JW Hsieh, P Hendri, CF Lin",
      "venue": "Multimedia Tools and Applications 81 (9), 11917-11929, 2022",
      "cited_by": 5,
-     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:XD-gHx7UXLsC",
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:XD-gHx7UXLsC",
      "citation_id": "mXUOEzwAAAAJ:XD-gHx7UXLsC"
     },
     {
@@ -823,7 +839,7 @@
      "authors": "ME Otgonbold, M Gochoo, F Alnajjar, L Ali, TH Tan, JW Hsieh, PY Chen",
      "venue": "Sensors 22 (6), 2315, 2022",
      "cited_by": 87,
-     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:yB1At4FlUx8C",
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:yB1At4FlUx8C",
      "citation_id": "mXUOEzwAAAAJ:yB1At4FlUx8C"
     },
     {
@@ -891,7 +907,7 @@
      "title": "Binary sensors-based privacy-preserved activity recognition of elderly living alone using an RNN",
      "authors": "TH Tan, L Badarch, WX Zeng, M Gochoo, FS Alnajjar, JW Hsieh",
      "venue": "Sensors 21 (16), 5371, 2021",
-     "cited_by": 32,
+     "cited_by": 31,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:ZuybSZzF8UAC",
      "citation_id": "mXUOEzwAAAAJ:ZuybSZzF8UAC"
     },
@@ -1072,7 +1088,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7404,
+     "cited_by": 7414,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1665,7 +1681,7 @@
      "authors": "LC Chen, JW Hsieh, CH Chuang, CY Huang, DY Chen",
      "venue": "Proceedings of the 21st International Conference on Pattern Recognition …, 2012",
      "cited_by": 5,
-     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:KxtntwgDAa4C",
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:KxtntwgDAa4C",
      "citation_id": "mXUOEzwAAAAJ:KxtntwgDAa4C"
     },
     {
@@ -1673,7 +1689,7 @@
      "authors": "CH Chuang, JW Hsieh, CC Lee, YN Chen, LW Tsai",
      "venue": "2012 Eighth International Conference on Intelligent Information Hiding and …, 2012",
      "cited_by": 7,
-     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:dfsIfKJdRG4C",
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:dfsIfKJdRG4C",
      "citation_id": "mXUOEzwAAAAJ:dfsIfKJdRG4C"
     },
     {
@@ -2520,7 +2536,7 @@
      "authors": "CC Chang, SK Yang, JW Hsieh, DZ Duan, MF Lin",
      "venue": "Pacific-Rim Conference on Multimedia, 1078-1083, 2001",
      "cited_by": 1,
-     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:L8Ckcad2t8MC",
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:L8Ckcad2t8MC",
      "citation_id": "mXUOEzwAAAAJ:L8Ckcad2t8MC"
     }
    ]
@@ -2533,7 +2549,7 @@
      "authors": "JW Hsieh, WEL Grimson, CC Chiang, YS Huang",
      "venue": "Proceedings 2000 International Conference on Image Processing (Cat. No …, 2000",
      "cited_by": 19,
-     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:P5F9QuxV20EC",
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:P5F9QuxV20EC",
      "citation_id": "mXUOEzwAAAAJ:P5F9QuxV20EC"
     }
    ]
