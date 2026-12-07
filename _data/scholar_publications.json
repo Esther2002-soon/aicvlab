@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:45:29Z",
+ "updated": "2026-12-07T08:29:26Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 367,
  "years": [
@@ -311,7 +311,7 @@
      "title": "FaceLiVT: Face Recognition Using Linear Vision Transformer with Structural Reparameterization for Mobile Device",
      "authors": "JWH Novendra Setyawan, Chi-Chia Sun, Mao-Hsiu Hsu, Wen-Kai Kuo",
      "venue": "2025 IEEE International Conference on Image Processing (ICIP), 2025",
-     "cited_by": 26,
+     "cited_by": 27,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:43bX7VzcjpAC",
      "citation_id": "mXUOEzwAAAAJ:43bX7VzcjpAC"
     },
@@ -883,7 +883,7 @@
      "title": "Parallel residual bi-fusion feature pyramid network for accurate single-shot object detection",
      "authors": "PY Chen, MC Chang, JW Hsieh, YS Chen",
      "venue": "IEEE Transactions on Image Processing 30, 9099 - 9111, 2021",
-     "cited_by": 171,
+     "cited_by": 172,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:JQOojiI6XY0C",
      "citation_id": "mXUOEzwAAAAJ:JQOojiI6XY0C"
     },
@@ -1016,7 +1016,7 @@
      "title": "CSPNet: AnewbackbonethatcanenhancelearningcapabilityofCNN",
      "authors": "LHY WangcY, YH Wu",
      "venue": "IEEE/CVFConferenceonComputerVisionandPatternRecognitionWorkshops. Piscataway …, 2020",
-     "cited_by": 71,
+     "cited_by": 74,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:cWzG1nlazyYC",
      "citation_id": "mXUOEzwAAAAJ:cWzG1nlazyYC"
     },
@@ -1024,7 +1024,7 @@
      "title": "IEEE Comp, SOC CSPNet: A New Backbone that can Enhance Learning Capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR …, 2020",
-     "cited_by": 11,
+     "cited_by": 13,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:sNmaIFBj_lkC",
      "citation_id": "mXUOEzwAAAAJ:sNmaIFBj_lkC"
     },
@@ -1040,7 +1040,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "WCYLHYMW YH, CPYHJWY IH",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 33,
+     "cited_by": 34,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:GtLg2Ama23sC",
      "citation_id": "mXUOEzwAAAAJ:GtLg2Ama23sC"
     },
@@ -1088,7 +1088,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7414,
+     "cited_by": 7413,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
