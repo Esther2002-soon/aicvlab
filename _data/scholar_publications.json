@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:29:26Z",
+ "updated": "2026-12-09T11:38:35Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 367,
  "years": [
@@ -74,7 +74,7 @@
      "title": "MICROVITV2: BEYOND THE FLOPS FOR EDGE ENERGY-FRIENDLY VISION TRANSFORMERS",
      "authors": "N Setyawan, CC Sun, MH Hsu, WK Kuo, JW Hsieh",
      "venue": "IEEE International Conference on Image Processing 2026, 2026",
-     "cited_by": 4,
+     "cited_by": 5,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:yxmsSjX2EkcC",
      "citation_id": "mXUOEzwAAAAJ:yxmsSjX2EkcC"
     },
@@ -202,7 +202,7 @@
      "title": "TinyFormer: Preserving Tiny Objects in YOLO-DETR Hybrid Real-time Detectors",
      "authors": "JW Hsieh, MY Kao, GW Kurniawan, KC Peng",
      "venue": "arXiv preprint arXiv:2605.25046, 2026",
-     "cited_by": 2,
+     "cited_by": 3,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:prdVHNxh-e8C",
      "citation_id": "mXUOEzwAAAAJ:prdVHNxh-e8C"
     },
@@ -907,7 +907,7 @@
      "title": "Binary sensors-based privacy-preserved activity recognition of elderly living alone using an RNN",
      "authors": "TH Tan, L Badarch, WX Zeng, M Gochoo, FS Alnajjar, JW Hsieh",
      "venue": "Sensors 21 (16), 5371, 2021",
-     "cited_by": 31,
+     "cited_by": 32,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:ZuybSZzF8UAC",
      "citation_id": "mXUOEzwAAAAJ:ZuybSZzF8UAC"
     },
@@ -1024,7 +1024,7 @@
      "title": "IEEE Comp, SOC CSPNet: A New Backbone that can Enhance Learning Capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR …, 2020",
-     "cited_by": 13,
+     "cited_by": 11,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:sNmaIFBj_lkC",
      "citation_id": "mXUOEzwAAAAJ:sNmaIFBj_lkC"
     },
@@ -1040,7 +1040,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "WCYLHYMW YH, CPYHJWY IH",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 34,
+     "cited_by": 33,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:GtLg2Ama23sC",
      "citation_id": "mXUOEzwAAAAJ:GtLg2Ama23sC"
     },
@@ -1088,7 +1088,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7413,
+     "cited_by": 7416,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1157,7 +1157,7 @@
      "title": "Novel IoT-based privacy-preserving yoga posture recognition system using low-resolution infrared sensors and deep learning",
      "authors": "M Gochoo, TH Tan, SC Huang, T Batjargal, JW Hsieh, FS Alnajjar, ...",
      "venue": "IEEE Internet of Things Journal 6 (4), 7192-7200, 2019",
-     "cited_by": 129,
+     "cited_by": 130,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:TFP_iSt0sucC",
      "citation_id": "mXUOEzwAAAAJ:TFP_iSt0sucC"
     }
@@ -2150,7 +2150,7 @@
      "title": "Building a remote supervisory control network system for smart home applications",
      "authors": "YP Tsou, JW Hsieh, CT Lin, CY Chen",
      "venue": "2006 IEEE International Conference on Systems, Man and Cybernetics 3, 1826-1830, 2006",
-     "cited_by": 89,
+     "cited_by": 90,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:KbBQZpvPDL4C",
      "citation_id": "mXUOEzwAAAAJ:KbBQZpvPDL4C"
     },
