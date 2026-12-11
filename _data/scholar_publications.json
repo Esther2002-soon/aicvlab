@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:38:35Z",
+ "updated": "2026-12-11T15:21:21Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 367,
  "years": [
@@ -588,7 +588,7 @@
      "title": "Smiletrack: Similarity learning for occlusion-aware multiple object tracking",
      "authors": "YH Wang, JW Hsieh, PY Chen, MC Chang, HH So, X Li",
      "venue": "Proceedings of the AAAI conference on artificial intelligence 38 (6), 5740-5748, 2024",
-     "cited_by": 211,
+     "cited_by": 210,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:HbR8gkJAVGIC",
      "citation_id": "mXUOEzwAAAAJ:HbR8gkJAVGIC"
     },
@@ -705,7 +705,7 @@
      "title": "Cooperative multi-objective reinforcement learning for traffic signal control and carbon emission reduction",
      "authors": "CR Tang, JW Hsieh, SY Teng",
      "venue": "arXiv preprint arXiv:2306.09662, 2023",
-     "cited_by": 14,
+     "cited_by": 13,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:M7yex6snE4oC",
      "citation_id": "mXUOEzwAAAAJ:M7yex6snE4oC"
     },
@@ -838,7 +838,7 @@
      "title": "SHEL5K: An extended dataset and benchmarking for safety helmet detection",
      "authors": "ME Otgonbold, M Gochoo, F Alnajjar, L Ali, TH Tan, JW Hsieh, PY Chen",
      "venue": "Sensors 22 (6), 2315, 2022",
-     "cited_by": 87,
+     "cited_by": 88,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:yB1At4FlUx8C",
      "citation_id": "mXUOEzwAAAAJ:yB1At4FlUx8C"
     },
@@ -1088,7 +1088,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7416,
+     "cited_by": 7415,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1109,7 +1109,7 @@
      "title": "Enriching variety of layer-wise learning information by gradient combination",
      "authors": "CY Wang, HYM Liao, PY Chen, JW Hsieh",
      "venue": "2019 IEEE/CVF International Conference on Computer Vision Workshop (ICCVW …, 2019",
-     "cited_by": 41,
+     "cited_by": 42,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:b0M2c_1WBrUC",
      "citation_id": "mXUOEzwAAAAJ:b0M2c_1WBrUC"
     },
