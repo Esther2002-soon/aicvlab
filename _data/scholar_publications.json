@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:43:43Z",
+ "updated": "2026-12-14T14:25:22Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 368,
  "years": [
@@ -82,7 +82,7 @@
      "title": "The 10th AI city challenge",
      "authors": "Z Tang, S Wang, DC Anastasiu, MC Chang, A Sharma, Q Kong, ...",
      "venue": "arXiv preprint arXiv:2608.17044, 2026",
-     "cited_by": 13,
+     "cited_by": 14,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:rHJHxKgnXwkC",
      "citation_id": "mXUOEzwAAAAJ:rHJHxKgnXwkC"
     },
@@ -455,7 +455,7 @@
      "title": "The 9th AI City Challenge",
      "authors": "Z Tang, S Wang, DC Anastasiu, MC Chang, A Sharma, Q Kong, N Kobori, ...",
      "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision …, 2025",
-     "cited_by": 109,
+     "cited_by": 110,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:7H_MAutzIkAC",
      "citation_id": "mXUOEzwAAAAJ:7H_MAutzIkAC"
     }
@@ -596,7 +596,7 @@
      "title": "Smiletrack: Similarity learning for occlusion-aware multiple object tracking",
      "authors": "YH Wang, JW Hsieh, PY Chen, MC Chang, HH So, X Li",
      "venue": "Proceedings of the AAAI conference on artificial intelligence 38 (6), 5740-5748, 2024",
-     "cited_by": 211,
+     "cited_by": 212,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:HbR8gkJAVGIC",
      "citation_id": "mXUOEzwAAAAJ:HbR8gkJAVGIC"
     },
@@ -846,7 +846,7 @@
      "title": "SHEL5K: An extended dataset and benchmarking for safety helmet detection",
      "authors": "ME Otgonbold, M Gochoo, F Alnajjar, L Ali, TH Tan, JW Hsieh, PY Chen",
      "venue": "Sensors 22 (6), 2315, 2022",
-     "cited_by": 89,
+     "cited_by": 88,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:yB1At4FlUx8C",
      "citation_id": "mXUOEzwAAAAJ:yB1At4FlUx8C"
     },
@@ -1024,7 +1024,7 @@
      "title": "CSPNet: AnewbackbonethatcanenhancelearningcapabilityofCNN",
      "authors": "LHY WangcY, YH Wu",
      "venue": "IEEE/CVFConferenceonComputerVisionandPatternRecognitionWorkshops. Piscataway …, 2020",
-     "cited_by": 72,
+     "cited_by": 75,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:cWzG1nlazyYC",
      "citation_id": "mXUOEzwAAAAJ:cWzG1nlazyYC"
     },
@@ -1096,7 +1096,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7437,
+     "cited_by": 7444,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1250,7 +1250,7 @@
      "title": "Image and Video Technology: 8th Pacific-Rim Symposium, PSIVT 2017, Wuhan, China, November 20-24, 2017, Revised Selected Papers",
      "authors": "M Paul, C Hitoshi, Q Huang",
      "venue": "Springer, 2018",
-     "cited_by": 14,
+     "cited_by": 13,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:7wO8s98CvbsC",
      "citation_id": "mXUOEzwAAAAJ:7wO8s98CvbsC"
     },
@@ -1295,7 +1295,7 @@
      "title": "Vehicle detection in Hsuehshan tunnel using background subtraction and deep belief network",
      "authors": "BJ Huang, JW Hsieh, CM Tsai",
      "venue": "Asian Conference on Intelligent Information and Database Systems, 217-226, 2017",
-     "cited_by": 17,
+     "cited_by": 18,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:Tiz5es2fbqcC",
      "citation_id": "mXUOEzwAAAAJ:Tiz5es2fbqcC"
     },
@@ -1606,7 +1606,7 @@
      "title": "Symmetrical SURF and its applications to vehicle detection and vehicle make and model recognition",
      "authors": "JW Hsieh, LC Chen, DY Chen",
      "venue": "IEEE Transactions on intelligent transportation systems 15 (1), 6-20, 2014",
-     "cited_by": 267,
+     "cited_by": 268,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:e5wmG9Sq2KIC",
      "citation_id": "mXUOEzwAAAAJ:e5wmG9Sq2KIC"
     },
@@ -1635,7 +1635,7 @@
      "title": "Vehicle make and model recognition using symmetrical SURF",
      "authors": "JW Hsieh, LC Chen, DY Chen, SC Cheng",
      "venue": "2013 10th IEEE International Conference on Advanced Video and Signal Based …, 2013",
-     "cited_by": 22,
+     "cited_by": 23,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:AXPGKjj_ei8C",
      "citation_id": "mXUOEzwAAAAJ:AXPGKjj_ei8C"
     },
@@ -2182,7 +2182,7 @@
      "title": "Automatic traffic surveillance system for vehicle tracking and classification",
      "authors": "JW Hsieh, SH Yu, YS Chen, WF Hu",
      "venue": "IEEE Transactions on intelligent transportation systems 7 (2), 175-187, 2006",
-     "cited_by": 642,
+     "cited_by": 641,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:a0OBvERweLwC",
      "citation_id": "mXUOEzwAAAAJ:a0OBvERweLwC"
     },
@@ -2328,7 +2328,7 @@
      "title": "Fast stitching algorithm for moving object detection and mosaic construction",
      "authors": "JW Hsieh",
      "venue": "Image and Vision Computing 22 (4), 291-306, 2004",
-     "cited_by": 103,
+     "cited_by": 102,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:roLk4NBRz8UC",
      "citation_id": "mXUOEzwAAAAJ:roLk4NBRz8UC"
     },
@@ -2772,7 +2772,7 @@
      "title": "M, Yeh IH., Wu YH, Chen PY, Hsieh JW (2019) CSPNet: a new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HY Liao",
      "venue": "arXiv preprint arXiv:1911.11929, 1911",
-     "cited_by": 2,
+     "cited_by": 4,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:FAceZFleit8C",
      "citation_id": "mXUOEzwAAAAJ:FAceZFleit8C"
     },
