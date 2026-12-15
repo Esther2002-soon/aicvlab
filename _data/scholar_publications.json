@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:25:22Z",
+ "updated": "2026-12-15T14:06:24Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 368,
  "years": [
@@ -713,7 +713,7 @@
      "title": "Cooperative multi-objective reinforcement learning for traffic signal control and carbon emission reduction",
      "authors": "CR Tang, JW Hsieh, SY Teng",
      "venue": "arXiv preprint arXiv:2306.09662, 2023",
-     "cited_by": 13,
+     "cited_by": 14,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:M7yex6snE4oC",
      "citation_id": "mXUOEzwAAAAJ:M7yex6snE4oC"
     },
@@ -915,7 +915,7 @@
      "title": "Binary sensors-based privacy-preserved activity recognition of elderly living alone using an RNN",
      "authors": "TH Tan, L Badarch, WX Zeng, M Gochoo, FS Alnajjar, JW Hsieh",
      "venue": "Sensors 21 (16), 5371, 2021",
-     "cited_by": 31,
+     "cited_by": 32,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:ZuybSZzF8UAC",
      "citation_id": "mXUOEzwAAAAJ:ZuybSZzF8UAC"
     },
@@ -1024,7 +1024,7 @@
      "title": "CSPNet: AnewbackbonethatcanenhancelearningcapabilityofCNN",
      "authors": "LHY WangcY, YH Wu",
      "venue": "IEEE/CVFConferenceonComputerVisionandPatternRecognitionWorkshops. Piscataway …, 2020",
-     "cited_by": 75,
+     "cited_by": 72,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:cWzG1nlazyYC",
      "citation_id": "mXUOEzwAAAAJ:cWzG1nlazyYC"
     },
@@ -1096,7 +1096,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7444,
+     "cited_by": 7460,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1165,7 +1165,7 @@
      "title": "Novel IoT-based privacy-preserving yoga posture recognition system using low-resolution infrared sensors and deep learning",
      "authors": "M Gochoo, TH Tan, SC Huang, T Batjargal, JW Hsieh, FS Alnajjar, ...",
      "venue": "IEEE Internet of Things Journal 6 (4), 7192-7200, 2019",
-     "cited_by": 130,
+     "cited_by": 132,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:TFP_iSt0sucC",
      "citation_id": "mXUOEzwAAAAJ:TFP_iSt0sucC"
     }
@@ -1242,7 +1242,7 @@
      "title": "Drone-based vacant parking space detection",
      "authors": "CF Peng, JW Hsieh, SW Leu, CH Chuang",
      "venue": "2018 32nd International Conference on Advanced Information Networking and …, 2018",
-     "cited_by": 57,
+     "cited_by": 58,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:t6usbXjVLHcC",
      "citation_id": "mXUOEzwAAAAJ:t6usbXjVLHcC"
     },
@@ -1250,7 +1250,7 @@
      "title": "Image and Video Technology: 8th Pacific-Rim Symposium, PSIVT 2017, Wuhan, China, November 20-24, 2017, Revised Selected Papers",
      "authors": "M Paul, C Hitoshi, Q Huang",
      "venue": "Springer, 2018",
-     "cited_by": 13,
+     "cited_by": 14,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:7wO8s98CvbsC",
      "citation_id": "mXUOEzwAAAAJ:7wO8s98CvbsC"
     },
@@ -1457,7 +1457,7 @@
      "title": "Vehicle make and model recognition using sparse representation and symmetrical SURFs",
      "authors": "LC Chen, JW Hsieh, Y Yan, DY Chen",
      "venue": "Pattern Recognition 48 (6), 1979-1998, 2015",
-     "cited_by": 99,
+     "cited_by": 100,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:738O_yMBCRsC",
      "citation_id": "mXUOEzwAAAAJ:738O_yMBCRsC"
     },
@@ -1643,7 +1643,7 @@
      "title": "Vehicle license plate recognition method and system thereof",
      "authors": "JW Hsieh, SY Chen",
      "venue": "US Patent 8,509,486, 2013",
-     "cited_by": 71,
+     "cited_by": 72,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:B3FOqHPlNUQC",
      "citation_id": "mXUOEzwAAAAJ:B3FOqHPlNUQC"
     },
@@ -2328,7 +2328,7 @@
      "title": "Fast stitching algorithm for moving object detection and mosaic construction",
      "authors": "JW Hsieh",
      "venue": "Image and Vision Computing 22 (4), 291-306, 2004",
-     "cited_by": 102,
+     "cited_by": 103,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:roLk4NBRz8UC",
      "citation_id": "mXUOEzwAAAAJ:roLk4NBRz8UC"
     },
@@ -2693,7 +2693,7 @@
      "title": "Wavelet-based shape from shading",
      "authors": "JW Hsieh, HYM Liao, MT Ko, KC Fan",
      "venue": "Graphical Models and Image Processing 57 (4), 343-362, 1995",
-     "cited_by": 54,
+     "cited_by": 55,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:pqnbT2bcN3wC",
      "citation_id": "mXUOEzwAAAAJ:pqnbT2bcN3wC"
     },
@@ -2772,7 +2772,7 @@
      "title": "M, Yeh IH., Wu YH, Chen PY, Hsieh JW (2019) CSPNet: a new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HY Liao",
      "venue": "arXiv preprint arXiv:1911.11929, 1911",
-     "cited_by": 4,
+     "cited_by": 2,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:FAceZFleit8C",
      "citation_id": "mXUOEzwAAAAJ:FAceZFleit8C"
     },
@@ -2804,7 +2804,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN. arXiv 2019",
      "authors": "CY Wang, HYM Liao, IH Yeh, YH Wu, PY Chen, JW Hsieh",
      "venue": "arXiv preprint arXiv:1911.11929 4, 1911",
-     "cited_by": 77,
+     "cited_by": 78,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:PVjk1bu6vJQC",
      "citation_id": "mXUOEzwAAAAJ:PVjk1bu6vJQC"
     },
