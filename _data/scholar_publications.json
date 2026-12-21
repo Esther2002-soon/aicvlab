@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:24:59Z",
+ "updated": "2026-12-21T05:51:25Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 368,
  "years": [
@@ -303,7 +303,7 @@
      "title": "Lightweight computation single-image fog removal based on a new improved adaptive dark channel prior",
      "authors": "CC Sun, AA Bryantono, JW Hsieh",
      "venue": "IEEE Transactions on Intelligent Transportation Systems, 2025",
-     "cited_by": 3,
+     "cited_by": 4,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:U4n9YNQMCAIC",
      "citation_id": "mXUOEzwAAAAJ:U4n9YNQMCAIC"
     },
@@ -375,7 +375,7 @@
      "title": "xLSTM-based urban traffic flow prediction for intelligent transportation governance",
      "authors": "CI Huang, JS Chang, JW Hsieh, JH Wu, WY Chang",
      "venue": "Applied Sciences 15 (14), 7859, 2025",
-     "cited_by": 6,
+     "cited_by": 7,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:4X0JR2_MtJMC",
      "citation_id": "mXUOEzwAAAAJ:4X0JR2_MtJMC"
     },
@@ -399,7 +399,7 @@
      "title": "Microvit: A vision transformer with low complexity self attention for edge device",
      "authors": "N Setyawan, CC Sun, MH Hsu, WK Kuo, JW Hsieh",
      "venue": "2025 IEEE International Symposium on Circuits and Systems (ISCAS), 1-5, 2025",
-     "cited_by": 33,
+     "cited_by": 34,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:lvd772isFD0C",
      "citation_id": "mXUOEzwAAAAJ:lvd772isFD0C"
     },
@@ -907,7 +907,7 @@
      "title": "Learnable discrete wavelet pooling (LDW-Pooling) for convolutional networks",
      "authors": "BS Wang, JW Hsieh, MC Chang, PY Chen, L Ke, S Lyu",
      "venue": "arXiv preprint arXiv:2109.06638, 2021",
-     "cited_by": 30,
+     "cited_by": 31,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:UHK10RUVsp4C",
      "citation_id": "mXUOEzwAAAAJ:UHK10RUVsp4C"
     },
@@ -915,7 +915,7 @@
      "title": "Binary sensors-based privacy-preserved activity recognition of elderly living alone using an RNN",
      "authors": "TH Tan, L Badarch, WX Zeng, M Gochoo, FS Alnajjar, JW Hsieh",
      "venue": "Sensors 21 (16), 5371, 2021",
-     "cited_by": 32,
+     "cited_by": 33,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:ZuybSZzF8UAC",
      "citation_id": "mXUOEzwAAAAJ:ZuybSZzF8UAC"
     },
@@ -1024,7 +1024,7 @@
      "title": "CSPNet: AnewbackbonethatcanenhancelearningcapabilityofCNN",
      "authors": "LHY WangcY, YH Wu",
      "venue": "IEEE/CVFConferenceonComputerVisionandPatternRecognitionWorkshops. Piscataway …, 2020",
-     "cited_by": 76,
+     "cited_by": 73,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:cWzG1nlazyYC",
      "citation_id": "mXUOEzwAAAAJ:cWzG1nlazyYC"
     },
@@ -1040,7 +1040,7 @@
      "title": "Recursive hybrid fusion pyramid network for real-time small object detection on embedded devices",
      "authors": "PY Chen, JW Hsieh, CY Wang, HYM Liao",
      "venue": "2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2020",
-     "cited_by": 45,
+     "cited_by": 46,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:mVmsd5A6BfQC",
      "citation_id": "mXUOEzwAAAAJ:mVmsd5A6BfQC"
     },
@@ -1096,7 +1096,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7474,
+     "cited_by": 7488,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -2804,7 +2804,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN. arXiv 2019",
      "authors": "CY Wang, HYM Liao, IH Yeh, YH Wu, PY Chen, JW Hsieh",
      "venue": "arXiv preprint arXiv:1911.11929 4, 1911",
-     "cited_by": 78,
+     "cited_by": 79,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:PVjk1bu6vJQC",
      "citation_id": "mXUOEzwAAAAJ:PVjk1bu6vJQC"
     },
