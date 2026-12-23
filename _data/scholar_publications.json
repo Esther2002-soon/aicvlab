@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:51:25Z",
+ "updated": "2026-12-23T06:12:11Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 368,
  "years": [
@@ -162,7 +162,7 @@
      "title": "Partial Ring Scan: Revisiting Scan Order in Vision State Space Models",
      "authors": "YK Hsieh, JW Hsieh, MC Chang, YC Tseng, KC Peng",
      "venue": "International Conference on Machine Learning (ICML), 2026",
-     "cited_by": 2,
+     "cited_by": 3,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:LdasjJ6CEcoC",
      "citation_id": "mXUOEzwAAAAJ:LdasjJ6CEcoC"
     },
@@ -210,7 +210,7 @@
      "title": "FaceLiVTv2: An Improved Hybrid Architecture for Efficient Mobile Face Recognition",
      "authors": "N Setyawan, CC Sun, MH Hsu, WK Kuo, JW Hsieh",
      "venue": "IEEE Transactions on Biometrics, Behavior, and Identity Science, 2026",
-     "cited_by": 5,
+     "cited_by": 6,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:wKETBy42zhYC",
      "citation_id": "mXUOEzwAAAAJ:wKETBy42zhYC"
     },
@@ -351,7 +351,7 @@
      "title": "Scalable Adaptive Sparse Attention Pruning: A Dynamic Approach for Efficient Neural Attention Mechanisms",
      "authors": "GW Kurniawan, JW Hsieh, CC Sun",
      "venue": "2025 IEEE 8th International Conference on Multimedia Information Processing …, 2025",
-     "cited_by": 1,
+     "cited_by": 2,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:kVjdVfd2voEC",
      "citation_id": "mXUOEzwAAAAJ:kVjdVfd2voEC"
     },
@@ -673,7 +673,7 @@
      "title": "SARAS-Net: Scale and relation aware Siamese network for change detection",
      "authors": "CP Chen, JW Hsieh, PY Chen, YK Hsieh, BS Wang",
      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 37 (12), 14187 …, 2023",
-     "cited_by": 125,
+     "cited_by": 126,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:p__nRnzSRKYC",
      "citation_id": "mXUOEzwAAAAJ:p__nRnzSRKYC"
     },
@@ -1024,7 +1024,7 @@
      "title": "CSPNet: AnewbackbonethatcanenhancelearningcapabilityofCNN",
      "authors": "LHY WangcY, YH Wu",
      "venue": "IEEE/CVFConferenceonComputerVisionandPatternRecognitionWorkshops. Piscataway …, 2020",
-     "cited_by": 73,
+     "cited_by": 76,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:cWzG1nlazyYC",
      "citation_id": "mXUOEzwAAAAJ:cWzG1nlazyYC"
     },
@@ -1056,7 +1056,7 @@
      "title": "Hong-Yuan Mark Liao I-Hau Yeh Yueh-Hua Wu Ping-Yang Chen and Jun-Wei Hsieh. Cspnet: A new backbone that can enhance learning capability of cnn",
      "authors": "CY Wang",
      "venue": "2020 IEEE/CVF Conference on Computer Vision and Pat-tern Recognition …, 2020",
-     "cited_by": 7,
+     "cited_by": 9,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:Dem6FJhTUoYC",
      "citation_id": "mXUOEzwAAAAJ:Dem6FJhTUoYC"
     },
@@ -1096,7 +1096,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7488,
+     "cited_by": 7489,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1117,7 +1117,7 @@
      "title": "Enriching variety of layer-wise learning information by gradient combination",
      "authors": "CY Wang, HYM Liao, PY Chen, JW Hsieh",
      "venue": "2019 IEEE/CVF International Conference on Computer Vision Workshop (ICCVW …, 2019",
-     "cited_by": 41,
+     "cited_by": 42,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:b0M2c_1WBrUC",
      "citation_id": "mXUOEzwAAAAJ:b0M2c_1WBrUC"
     },
@@ -1242,7 +1242,7 @@
      "title": "Drone-based vacant parking space detection",
      "authors": "CF Peng, JW Hsieh, SW Leu, CH Chuang",
      "venue": "2018 32nd International Conference on Advanced Information Networking and …, 2018",
-     "cited_by": 58,
+     "cited_by": 59,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:t6usbXjVLHcC",
      "citation_id": "mXUOEzwAAAAJ:t6usbXjVLHcC"
     },
@@ -2182,7 +2182,7 @@
      "title": "Automatic traffic surveillance system for vehicle tracking and classification",
      "authors": "JW Hsieh, SH Yu, YS Chen, WF Hu",
      "venue": "IEEE Transactions on intelligent transportation systems 7 (2), 175-187, 2006",
-     "cited_by": 641,
+     "cited_by": 642,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:a0OBvERweLwC",
      "citation_id": "mXUOEzwAAAAJ:a0OBvERweLwC"
     },
