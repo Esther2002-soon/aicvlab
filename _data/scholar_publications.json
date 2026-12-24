@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:12:11Z",
+ "updated": "2026-12-24T06:19:13Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 368,
  "years": [
@@ -846,7 +846,7 @@
      "title": "SHEL5K: An extended dataset and benchmarking for safety helmet detection",
      "authors": "ME Otgonbold, M Gochoo, F Alnajjar, L Ali, TH Tan, JW Hsieh, PY Chen",
      "venue": "Sensors 22 (6), 2315, 2022",
-     "cited_by": 88,
+     "cited_by": 89,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:yB1At4FlUx8C",
      "citation_id": "mXUOEzwAAAAJ:yB1At4FlUx8C"
     },
@@ -915,7 +915,7 @@
      "title": "Binary sensors-based privacy-preserved activity recognition of elderly living alone using an RNN",
      "authors": "TH Tan, L Badarch, WX Zeng, M Gochoo, FS Alnajjar, JW Hsieh",
      "venue": "Sensors 21 (16), 5371, 2021",
-     "cited_by": 33,
+     "cited_by": 32,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:ZuybSZzF8UAC",
      "citation_id": "mXUOEzwAAAAJ:ZuybSZzF8UAC"
     },
@@ -1048,7 +1048,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "WCYLHYMW YH, CPYHJWY IH",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 33,
+     "cited_by": 36,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:GtLg2Ama23sC",
      "citation_id": "mXUOEzwAAAAJ:GtLg2Ama23sC"
     },
@@ -1056,7 +1056,7 @@
      "title": "Hong-Yuan Mark Liao I-Hau Yeh Yueh-Hua Wu Ping-Yang Chen and Jun-Wei Hsieh. Cspnet: A new backbone that can enhance learning capability of cnn",
      "authors": "CY Wang",
      "venue": "2020 IEEE/CVF Conference on Computer Vision and Pat-tern Recognition …, 2020",
-     "cited_by": 9,
+     "cited_by": 7,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:Dem6FJhTUoYC",
      "citation_id": "mXUOEzwAAAAJ:Dem6FJhTUoYC"
     },
@@ -1096,7 +1096,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7489,
+     "cited_by": 7490,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1826,7 +1826,7 @@
      "title": "Vision-based vehicle surveillance and parking lot management using multiple cameras",
      "authors": "LC Chen, JW Hsieh, WR Lai, CX Wu, SY Chen",
      "venue": "2010 Sixth International Conference on Intelligent Information Hiding and …, 2010",
-     "cited_by": 34,
+     "cited_by": 36,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:vV6vV6tmYwMC",
      "citation_id": "mXUOEzwAAAAJ:vV6vV6tmYwMC"
     },
