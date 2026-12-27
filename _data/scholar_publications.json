@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T06:08:19Z",
+ "updated": "2026-12-27T05:57:11Z",
  "author_id": "mXUOEzwAAAAJ",
- "count": 370,
+ "count": 373,
  "years": [
   {
    "year": "2026",
@@ -162,7 +162,7 @@
      "title": "Partial Ring Scan: Revisiting Scan Order in Vision State Space Models",
      "authors": "YK Hsieh, JW Hsieh, MC Chang, YC Tseng, KC Peng",
      "venue": "International Conference on Machine Learning (ICML), 2026",
-     "cited_by": 3,
+     "cited_by": 4,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:LdasjJ6CEcoC",
      "citation_id": "mXUOEzwAAAAJ:LdasjJ6CEcoC"
     },
@@ -596,7 +596,7 @@
      "title": "Smiletrack: Similarity learning for occlusion-aware multiple object tracking",
      "authors": "YH Wang, JW Hsieh, PY Chen, MC Chang, HH So, X Li",
      "venue": "Proceedings of the AAAI conference on artificial intelligence 38 (6), 5740-5748, 2024",
-     "cited_by": 213,
+     "cited_by": 214,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:HbR8gkJAVGIC",
      "citation_id": "mXUOEzwAAAAJ:HbR8gkJAVGIC"
     },
@@ -713,7 +713,7 @@
      "title": "Cooperative multi-objective reinforcement learning for traffic signal control and carbon emission reduction",
      "authors": "CR Tang, JW Hsieh, SY Teng",
      "venue": "arXiv preprint arXiv:2306.09662, 2023",
-     "cited_by": 14,
+     "cited_by": 13,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:M7yex6snE4oC",
      "citation_id": "mXUOEzwAAAAJ:M7yex6snE4oC"
     },
@@ -915,7 +915,7 @@
      "title": "Binary sensors-based privacy-preserved activity recognition of elderly living alone using an RNN",
      "authors": "TH Tan, L Badarch, WX Zeng, M Gochoo, FS Alnajjar, JW Hsieh",
      "venue": "Sensors 21 (16), 5371, 2021",
-     "cited_by": 32,
+     "cited_by": 33,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:ZuybSZzF8UAC",
      "citation_id": "mXUOEzwAAAAJ:ZuybSZzF8UAC"
     },
@@ -1056,7 +1056,7 @@
      "title": "Hong-Yuan Mark Liao I-Hau Yeh Yueh-Hua Wu Ping-Yang Chen and Jun-Wei Hsieh. Cspnet: A new backbone that can enhance learning capability of cnn",
      "authors": "CY Wang",
      "venue": "2020 IEEE/CVF Conference on Computer Vision and Pat-tern Recognition …, 2020",
-     "cited_by": 9,
+     "cited_by": 7,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:Dem6FJhTUoYC",
      "citation_id": "mXUOEzwAAAAJ:Dem6FJhTUoYC"
     },
@@ -1096,7 +1096,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7507,
+     "cited_by": 7510,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -2821,6 +2821,30 @@
   {
    "year": "Other",
    "items": [
+    {
+     "title": "FedPGRL: Prototype-Guided Refinement for Noisy Long-Tailed Federated Learning",
+     "authors": "JW Hsieh, TL Wang, KC Peng, YK Hsieh, X Li, MC Chang",
+     "venue": "",
+     "cited_by": 0,
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:O0nohqN1r9EC",
+     "citation_id": "mXUOEzwAAAAJ:O0nohqN1r9EC"
+    },
+    {
+     "title": "OCShell-Mamba: Object-Centric Shell Propagation for Vision State Space Models",
+     "authors": "YT Hsieh, KC Peng, CC Hsu, MC Chang, X Li, JW Hsieh",
+     "venue": "",
+     "cited_by": 0,
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:-95Q15plzcUC",
+     "citation_id": "mXUOEzwAAAAJ:-95Q15plzcUC"
+    },
+    {
+     "title": "GroundProbe: A Benchmark for Diagnosing Language Grounding in Robotic Policies",
+     "authors": "BY Yu, JY Chen, MC Chang, X Li, KC Peng, JW Hsieh",
+     "venue": "",
+     "cited_by": 0,
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:1DsIQWDZLl8C",
+     "citation_id": "mXUOEzwAAAAJ:1DsIQWDZLl8C"
+    },
     {
      "title": "AAMamba: Not All Voxels Deserve Equal Tokens in Mamba-Based 3D Medical Image Segmentation",
      "authors": "GW Kurniawan, JW Hsieh, CC Sun, MC Chang, X Li",
