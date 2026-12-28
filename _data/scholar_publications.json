@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T05:57:11Z",
+ "updated": "2026-12-28T06:52:44Z",
  "author_id": "mXUOEzwAAAAJ",
- "count": 373,
+ "count": 374,
  "years": [
   {
    "year": "2026",
@@ -319,7 +319,7 @@
      "title": "FaceLiVT: Face Recognition Using Linear Vision Transformer with Structural Reparameterization for Mobile Device",
      "authors": "JWH Novendra Setyawan, Chi-Chia Sun, Mao-Hsiu Hsu, Wen-Kai Kuo",
      "venue": "2025 IEEE International Conference on Image Processing (ICIP), 2025",
-     "cited_by": 29,
+     "cited_by": 30,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:43bX7VzcjpAC",
      "citation_id": "mXUOEzwAAAAJ:43bX7VzcjpAC"
     },
@@ -327,7 +327,7 @@
      "title": "RepSFNet: A Single Fusion Network with Structural Reparameterization for Crowd Counting",
      "authors": "MN Achmadiah, CC Sun, WK Kuo, JW Hsieh",
      "venue": "2025 IEEE International Conference on Advanced Visual and Signal-Based …, 2025",
-     "cited_by": 6,
+     "cited_by": 7,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:lgwcVrK6X84C",
      "citation_id": "mXUOEzwAAAAJ:lgwcVrK6X84C"
     },
@@ -399,7 +399,7 @@
      "title": "Microvit: A vision transformer with low complexity self attention for edge device",
      "authors": "N Setyawan, CC Sun, MH Hsu, WK Kuo, JW Hsieh",
      "venue": "2025 IEEE International Symposium on Circuits and Systems (ISCAS), 1-5, 2025",
-     "cited_by": 34,
+     "cited_by": 35,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:lvd772isFD0C",
      "citation_id": "mXUOEzwAAAAJ:lvd772isFD0C"
     },
@@ -891,7 +891,7 @@
      "title": "Parallel residual bi-fusion feature pyramid network for accurate single-shot object detection",
      "authors": "PY Chen, MC Chang, JW Hsieh, YS Chen",
      "venue": "IEEE Transactions on Image Processing 30, 9099 - 9111, 2021",
-     "cited_by": 173,
+     "cited_by": 174,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:JQOojiI6XY0C",
      "citation_id": "mXUOEzwAAAAJ:JQOojiI6XY0C"
     },
@@ -915,7 +915,7 @@
      "title": "Binary sensors-based privacy-preserved activity recognition of elderly living alone using an RNN",
      "authors": "TH Tan, L Badarch, WX Zeng, M Gochoo, FS Alnajjar, JW Hsieh",
      "venue": "Sensors 21 (16), 5371, 2021",
-     "cited_by": 33,
+     "cited_by": 34,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:ZuybSZzF8UAC",
      "citation_id": "mXUOEzwAAAAJ:ZuybSZzF8UAC"
     },
@@ -1024,7 +1024,7 @@
      "title": "CSPNet: AnewbackbonethatcanenhancelearningcapabilityofCNN",
      "authors": "LHY WangcY, YH Wu",
      "venue": "IEEE/CVFConferenceonComputerVisionandPatternRecognitionWorkshops. Piscataway …, 2020",
-     "cited_by": 73,
+     "cited_by": 74,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:cWzG1nlazyYC",
      "citation_id": "mXUOEzwAAAAJ:cWzG1nlazyYC"
     },
@@ -1096,7 +1096,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7510,
+     "cited_by": 7515,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1242,7 +1242,7 @@
      "title": "Drone-based vacant parking space detection",
      "authors": "CF Peng, JW Hsieh, SW Leu, CH Chuang",
      "venue": "2018 32nd International Conference on Advanced Information Networking and …, 2018",
-     "cited_by": 59,
+     "cited_by": 58,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:t6usbXjVLHcC",
      "citation_id": "mXUOEzwAAAAJ:t6usbXjVLHcC"
     },
@@ -2182,7 +2182,7 @@
      "title": "Automatic traffic surveillance system for vehicle tracking and classification",
      "authors": "JW Hsieh, SH Yu, YS Chen, WF Hu",
      "venue": "IEEE Transactions on intelligent transportation systems 7 (2), 175-187, 2006",
-     "cited_by": 642,
+     "cited_by": 643,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:a0OBvERweLwC",
      "citation_id": "mXUOEzwAAAAJ:a0OBvERweLwC"
     },
@@ -2821,6 +2821,14 @@
   {
    "year": "Other",
    "items": [
+    {
+     "title": "SPARNet: Breaking the Detail–Direction Trade-off in 3D Medical State-Space Models with Scale-Preserving Radial Scanning",
+     "authors": "JW Hsieh, YC Wang, GW Kurniawan, YT Hsieh, MC Chang, PINWEI LIN, ...",
+     "venue": "",
+     "cited_by": 0,
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:uVUOdF_882EC",
+     "citation_id": "mXUOEzwAAAAJ:uVUOdF_882EC"
+    },
     {
      "title": "FedPGRL: Prototype-Guided Refinement for Noisy Long-Tailed Federated Learning",
      "authors": "JW Hsieh, TL Wang, KC Peng, YK Hsieh, X Li, MC Chang",
