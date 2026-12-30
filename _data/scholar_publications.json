@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:52:44Z",
+ "updated": "2026-12-30T06:44:42Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 374,
  "years": [
@@ -673,7 +673,7 @@
      "title": "SARAS-Net: Scale and relation aware Siamese network for change detection",
      "authors": "CP Chen, JW Hsieh, PY Chen, YK Hsieh, BS Wang",
      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 37 (12), 14187 …, 2023",
-     "cited_by": 126,
+     "cited_by": 127,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:p__nRnzSRKYC",
      "citation_id": "mXUOEzwAAAAJ:p__nRnzSRKYC"
     },
@@ -907,7 +907,7 @@
      "title": "Learnable discrete wavelet pooling (LDW-Pooling) for convolutional networks",
      "authors": "BS Wang, JW Hsieh, MC Chang, PY Chen, L Ke, S Lyu",
      "venue": "arXiv preprint arXiv:2109.06638, 2021",
-     "cited_by": 31,
+     "cited_by": 32,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:UHK10RUVsp4C",
      "citation_id": "mXUOEzwAAAAJ:UHK10RUVsp4C"
     },
@@ -1056,7 +1056,7 @@
      "title": "Hong-Yuan Mark Liao I-Hau Yeh Yueh-Hua Wu Ping-Yang Chen and Jun-Wei Hsieh. Cspnet: A new backbone that can enhance learning capability of cnn",
      "authors": "CY Wang",
      "venue": "2020 IEEE/CVF Conference on Computer Vision and Pat-tern Recognition …, 2020",
-     "cited_by": 7,
+     "cited_by": 9,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:Dem6FJhTUoYC",
      "citation_id": "mXUOEzwAAAAJ:Dem6FJhTUoYC"
     },
@@ -2097,7 +2097,7 @@
      "title": "Suspicious object detection and robbery event analysis",
      "authors": "CH Chuang, JW Hsieh, KC Fan",
      "venue": "2007 16th International Conference on Computer Communications and Networks …, 2007",
-     "cited_by": 15,
+     "cited_by": 16,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:UeHWp8X0CEIC",
      "citation_id": "mXUOEzwAAAAJ:UeHWp8X0CEIC"
     },
@@ -2182,7 +2182,7 @@
      "title": "Automatic traffic surveillance system for vehicle tracking and classification",
      "authors": "JW Hsieh, SH Yu, YS Chen, WF Hu",
      "venue": "IEEE Transactions on intelligent transportation systems 7 (2), 175-187, 2006",
-     "cited_by": 643,
+     "cited_by": 644,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:a0OBvERweLwC",
      "citation_id": "mXUOEzwAAAAJ:a0OBvERweLwC"
     },
