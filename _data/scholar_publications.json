@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:44:42Z",
+ "updated": "2026-12-31T06:42:16Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 374,
  "years": [
@@ -87,14 +87,6 @@
      "citation_id": "mXUOEzwAAAAJ:rHJHxKgnXwkC"
     },
     {
-     "title": "Confidence scores in open-vocabulary detection are a biased mixture of scale and semantics",
-     "authors": "YT Soon, JW Hsieh",
-     "venue": "International Conference on Pattern Recognition, 189-202, 2026",
-     "cited_by": 1,
-     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:LPtt_HFRSbwC",
-     "citation_id": "mXUOEzwAAAAJ:LPtt_HFRSbwC"
-    },
-    {
      "title": "CoDAT: Collaborative dual-attention transformer with low-cost temporal modeling for efficient edge action recognition",
      "authors": "N Setyawan, CC Sun, MH Hsu, WK Kuo, JM Guo, JW Hsieh",
      "venue": "IEEE Internet of Things Journal, 2026",
@@ -117,6 +109,14 @@
      "cited_by": 0,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:j7_hQOaDUrUC",
      "citation_id": "mXUOEzwAAAAJ:j7_hQOaDUrUC"
+    },
+    {
+     "title": "Confidence Scores in Open-Vocabulary Detection Are a Biased Mixture of Scale and Semantics",
+     "authors": "YT Soon, JW Hsieh",
+     "venue": "arXiv preprint arXiv:2607.10993, 2026",
+     "cited_by": 1,
+     "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:LPtt_HFRSbwC",
+     "citation_id": "mXUOEzwAAAAJ:LPtt_HFRSbwC"
     },
     {
      "title": "FE-DETRAC: An Infrastructure Fisheye Video Benchmark with Distortion-Aware Hybrid Data Association for Multi-Object Tracking",
@@ -415,7 +415,7 @@
      "title": "Cross-scale overlapping patch-based attention network for road crack detection",
      "authors": "PH Chen, JW Hsieh, YK Hsieh, CW Chang, DY Huang",
      "venue": "IEEE Transactions on Intelligent Transportation Systems 26 (6), 7587-7599, 2025",
-     "cited_by": 13,
+     "cited_by": 12,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:vDZJ-YLwNdEC",
      "citation_id": "mXUOEzwAAAAJ:vDZJ-YLwNdEC"
     },
@@ -673,7 +673,7 @@
      "title": "SARAS-Net: Scale and relation aware Siamese network for change detection",
      "authors": "CP Chen, JW Hsieh, PY Chen, YK Hsieh, BS Wang",
      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 37 (12), 14187 …, 2023",
-     "cited_by": 127,
+     "cited_by": 126,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:p__nRnzSRKYC",
      "citation_id": "mXUOEzwAAAAJ:p__nRnzSRKYC"
     },
@@ -713,7 +713,7 @@
      "title": "Cooperative multi-objective reinforcement learning for traffic signal control and carbon emission reduction",
      "authors": "CR Tang, JW Hsieh, SY Teng",
      "venue": "arXiv preprint arXiv:2306.09662, 2023",
-     "cited_by": 13,
+     "cited_by": 14,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:M7yex6snE4oC",
      "citation_id": "mXUOEzwAAAAJ:M7yex6snE4oC"
     },
@@ -891,7 +891,7 @@
      "title": "Parallel residual bi-fusion feature pyramid network for accurate single-shot object detection",
      "authors": "PY Chen, MC Chang, JW Hsieh, YS Chen",
      "venue": "IEEE Transactions on Image Processing 30, 9099 - 9111, 2021",
-     "cited_by": 174,
+     "cited_by": 175,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:JQOojiI6XY0C",
      "citation_id": "mXUOEzwAAAAJ:JQOojiI6XY0C"
     },
@@ -1056,7 +1056,7 @@
      "title": "Hong-Yuan Mark Liao I-Hau Yeh Yueh-Hua Wu Ping-Yang Chen and Jun-Wei Hsieh. Cspnet: A new backbone that can enhance learning capability of cnn",
      "authors": "CY Wang",
      "venue": "2020 IEEE/CVF Conference on Computer Vision and Pat-tern Recognition …, 2020",
-     "cited_by": 9,
+     "cited_by": 7,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:Dem6FJhTUoYC",
      "citation_id": "mXUOEzwAAAAJ:Dem6FJhTUoYC"
     },
@@ -1096,7 +1096,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7515,
+     "cited_by": 7517,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1388,7 +1388,7 @@
      "title": "Motion-based vehicle detection in Hsuehshan Tunnel",
      "authors": "CM Tsai, JW Hsieh, FY Shih",
      "venue": "2016 Eighth International Conference on Advanced Computational Intelligence …, 2016",
-     "cited_by": 9,
+     "cited_by": 8,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:WA5NYHcadZ8C",
      "citation_id": "mXUOEzwAAAAJ:WA5NYHcadZ8C"
     },
@@ -2097,7 +2097,7 @@
      "title": "Suspicious object detection and robbery event analysis",
      "authors": "CH Chuang, JW Hsieh, KC Fan",
      "venue": "2007 16th International Conference on Computer Communications and Networks …, 2007",
-     "cited_by": 16,
+     "cited_by": 17,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:UeHWp8X0CEIC",
      "citation_id": "mXUOEzwAAAAJ:UeHWp8X0CEIC"
     },
@@ -2121,7 +2121,7 @@
      "title": "Vehicle detection using normalized color and edge map",
      "authors": "LW Tsai, JW Hsieh, KC Fan",
      "venue": "IEEE transactions on Image Processing 16 (3), 850-864, 2007",
-     "cited_by": 358,
+     "cited_by": 357,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:tOudhMTPpwUC",
      "citation_id": "mXUOEzwAAAAJ:tOudhMTPpwUC"
     },
