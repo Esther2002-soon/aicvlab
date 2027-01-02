@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:42:16Z",
+ "updated": "2027-01-02T06:40:36Z",
  "author_id": "mXUOEzwAAAAJ",
  "count": 374,
  "years": [
@@ -319,7 +319,7 @@
      "title": "FaceLiVT: Face Recognition Using Linear Vision Transformer with Structural Reparameterization for Mobile Device",
      "authors": "JWH Novendra Setyawan, Chi-Chia Sun, Mao-Hsiu Hsu, Wen-Kai Kuo",
      "venue": "2025 IEEE International Conference on Image Processing (ICIP), 2025",
-     "cited_by": 30,
+     "cited_by": 31,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:43bX7VzcjpAC",
      "citation_id": "mXUOEzwAAAAJ:43bX7VzcjpAC"
     },
@@ -705,7 +705,7 @@
      "title": "Fisheye8k: A benchmark and dataset for fisheye camera object detection",
      "authors": "M Gochoo, ME Otgonbold, E Ganbold, JW Hsieh, MC Chang, PY Chen, ...",
      "venue": "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition …, 2023",
-     "cited_by": 95,
+     "cited_by": 96,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:VaXvl8Fpj5cC",
      "citation_id": "mXUOEzwAAAAJ:VaXvl8Fpj5cC"
     },
@@ -915,7 +915,7 @@
      "title": "Binary sensors-based privacy-preserved activity recognition of elderly living alone using an RNN",
      "authors": "TH Tan, L Badarch, WX Zeng, M Gochoo, FS Alnajjar, JW Hsieh",
      "venue": "Sensors 21 (16), 5371, 2021",
-     "cited_by": 34,
+     "cited_by": 33,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:ZuybSZzF8UAC",
      "citation_id": "mXUOEzwAAAAJ:ZuybSZzF8UAC"
     },
@@ -1096,7 +1096,7 @@
      "title": "CSPNet: A new backbone that can enhance learning capability of CNN",
      "authors": "CY Wang, HYM Liao, YH Wu, PY Chen, JW Hsieh, IH Yeh",
      "venue": "Proceedings of the IEEE/CVF conference on computer vision and pattern …, 2020",
-     "cited_by": 7517,
+     "cited_by": 7521,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:NhqRSupF_l8C",
      "citation_id": "mXUOEzwAAAAJ:NhqRSupF_l8C"
     }
@@ -1250,7 +1250,7 @@
      "title": "Image and Video Technology: 8th Pacific-Rim Symposium, PSIVT 2017, Wuhan, China, November 20-24, 2017, Revised Selected Papers",
      "authors": "M Paul, C Hitoshi, Q Huang",
      "venue": "Springer, 2018",
-     "cited_by": 14,
+     "cited_by": 13,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:7wO8s98CvbsC",
      "citation_id": "mXUOEzwAAAAJ:7wO8s98CvbsC"
     },
@@ -2182,7 +2182,7 @@
      "title": "Automatic traffic surveillance system for vehicle tracking and classification",
      "authors": "JW Hsieh, SH Yu, YS Chen, WF Hu",
      "venue": "IEEE Transactions on intelligent transportation systems 7 (2), 175-187, 2006",
-     "cited_by": 644,
+     "cited_by": 643,
      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mXUOEzwAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mXUOEzwAAAAJ:a0OBvERweLwC",
      "citation_id": "mXUOEzwAAAAJ:a0OBvERweLwC"
     },
